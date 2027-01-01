@@ -17,12 +17,12 @@
   },
   "dependencies": {
     "@angular/animations": "22.3.4",
-    "@angular/cdk": "22.3.4",
+    "@angular/cdk": "22.3.5",
     "@angular/common": "22.3.4",
     "@angular/compiler": "22.3.4",
     "@angular/core": "22.3.4",
     "@angular/forms": "22.3.4",
-    "@angular/material": "22.3.4",
+    "@angular/material": "22.3.5",
     "@angular/platform-browser": "22.3.4",
     "@angular/platform-browser-dynamic": "22.3.4",
     "@angular/router": "22.3.4",
@@ -37,7 +37,7 @@
     "@eslint/js": "^10.0.1",
     "@types/jasmine": "^7",
     "@types/node": "^26.6.12",
-    "angular-eslint": "^22.8.0",
+    "angular-eslint": "^22.9.0",
     "eslint": "^10.17.0",
     "istanbul-lib-instrument": "^6.0.3",
     "jasmine-core": "6.3.0",
@@ -49,7 +49,7 @@
     "karma-jasmine-html-reporter": "~2.3.0",
     "ng-packagr": "^22.3.0",
     "typescript": "6.0.3",
-    "typescript-eslint": "^8.76.0",
+    "typescript-eslint": "^8.79.0",
     "vitest": "^4.1.12"
   }
 }
